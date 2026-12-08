@@ -196,7 +196,7 @@ html {
 }
 
 .about-content{
-    width: 70%;
+    width: 65%;
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -244,10 +244,10 @@ html {
 }
 
 #fillPython{
-    width: 90%;
+    width: 80%;
 }
 #fillCpp{
-    width: 90%;
+    width: 80%;
 }
 #fillAI{
     width: 90%;
@@ -657,7 +657,7 @@ html {
 
     .skill-name {
         flex: none;
-        width: 180px;
+        width: 200px;
         text-align: left;
     }
 
