@@ -282,13 +282,15 @@ html {
 
 .project-image-container{
     width: 100%;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 16 / 10;
     overflow: hidden;
+    background-color: #F2F2F7;
 }
 .project-image-container img{
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: top center;
     flex-shrink: 0;
     display: block;
 
@@ -638,7 +640,7 @@ html {
     }
 
     .project-image-container {
-        aspect-ratio: 16 / 9;
+        aspect-ratio: 16 / 10;
     }
     .project-button {
         width: 100%;
