@@ -227,8 +227,14 @@ html {
 
 }
 .skill-name{
-    width: 100px;
+    flex: 1;
     font-weight: 700;
+    line-height: 1.4;
+}
+.skill-note{
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
 }
 
 /* FILLING THE % FOR EACH SKILL */
@@ -240,7 +246,10 @@ html {
 #fillPython{
     width: 90%;
 }
-#fillJava{
+#fillCpp{
+    width: 90%;
+}
+#fillAI{
     width: 90%;
 }
 
@@ -647,7 +656,8 @@ html {
     }
 
     .skill-name {
-        width: 100px;
+        flex: none;
+        width: 180px;
         text-align: left;
     }
 
